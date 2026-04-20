@@ -45,6 +45,37 @@ The popup shows your extension ID. Click **Copy** next to the install command, t
 
 This installs the native messaging manifest for Google Chrome, Google Chrome for Testing, and Chromium on macOS, plus the default/current config-home locations for those browsers on Linux. Fully quit and reopen that browser. The popup will show **Connected** when ready.
 
+## Claude Code Usage
+
+This fork adds a Claude Code plugin alongside the upstream Pi integration.
+
+### Install
+
+1. Clone and build:
+   ```bash
+   git clone https://github.com/Alegherix/pi-annotate.git ~/Development/PersonalProjects/pi-annotate-cc
+   cd ~/Development/PersonalProjects/pi-annotate-cc
+   npm install && npm run build
+   ```
+2. Load `chrome-extension/` in your browser (see Quick Start step 2).
+3. Install native host: `cd chrome-extension/native && ./install.sh <extension-id>`
+4. Install plugin: `claude plugin install ./claude-plugin` (or `claude mcp add pi-annotate-cc -- node $PWD/dist/src/mcp-server.js` + drop `claude-plugin/commands/annotate.md` into `~/.claude/commands/`).
+
+### Usage (Claude Code)
+
+```
+/annotate                  # Current browser tab
+/annotate https://x.com    # Opens URL first
+```
+
+The `annotate` MCP tool is also callable directly by the agent.
+
+### Disable
+
+```
+claude plugin disable pi-annotate-cc
+```
+
 ## Usage
 
 ```bash
