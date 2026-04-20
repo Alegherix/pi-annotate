@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pi-annotate-cc": {
+      "command": "node",
+      "args": ["/home/alegherix/Development/PersonalProjects/pi-annotate-cc/dist/src/mcp-server.js"]
+    }
+  }
+}

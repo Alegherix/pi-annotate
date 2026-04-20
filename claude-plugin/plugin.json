@@ -1,0 +1,5 @@
+{
+  "name": "pi-annotate-cc",
+  "version": "0.1.0",
+  "description": "Visual browser annotation for Claude Code (port of nicobailon/pi-annotate)"
+}
