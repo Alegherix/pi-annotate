@@ -22,6 +22,9 @@
     "chrome-extension",
     "extension"
   ],
+  "bin": {
+    "pi-annotate-cc-mcp": "./dist/mcp-server.js"
+  },
   "files": [
     "index.ts",
     "types.ts",
@@ -32,10 +35,21 @@
     "CHANGELOG.md",
     "LICENSE"
   ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch"
+  },
   "pi": {
     "extensions": [
       "./index.ts"
     ],
     "video": "https://github.com/nicobailon/pi-annotate/raw/refs/heads/main/demo.mp4"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
   }
 }
