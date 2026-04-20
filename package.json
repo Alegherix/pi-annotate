@@ -46,7 +46,8 @@
     "video": "https://github.com/nicobailon/pi-annotate/raw/refs/heads/main/demo.mp4"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0"
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@types/node": "^25.6.0",
