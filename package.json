@@ -23,7 +23,7 @@
     "extension"
   ],
   "bin": {
-    "pi-annotate-cc-mcp": "./dist/mcp-server.js"
+    "pi-annotate-cc-mcp": "./dist/src/mcp-server.js"
   },
   "files": [
     "index.ts",
